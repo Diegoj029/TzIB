@@ -1,0 +1,52 @@
+id: line-explorer
+title: Move the line
+description: Explore how slope and intercept affect a linear function.
+type: cartesian-2d
+viewport:
+  x: [-10, 10]
+  y: [-10, 10]
+  pan: true
+  zoom: true
+  grid: true
+  axes: true
+  lockAspectRatio: true
+parameters:
+  m:
+    label: Slope
+    value: 1
+    min: -5
+    max: 5
+    step: 0.25
+  b:
+    label: Y-intercept
+    value: 0
+    min: -10
+    max: 10
+    step: 0.5
+expressions:
+  - id: line
+    latex: "y = mx + b"
+    expression: "y = m*x + b"
+    style:
+      stroke: "var(--tzib-accent)"
+      strokeWidth: 3
+controls:
+  - type: slider
+    parameter: m
+    label: Slope
+    showValue: true
+  - type: slider
+    parameter: b
+    label: Y-intercept
+    showValue: true
+dynamicText:
+  - when: "m > 0"
+    text: "The line rises from left to right."
+  - when: "m < 0"
+    text: "The line falls from left to right."
+accessibility:
+  label: "Interactive Cartesian graph of y equals m x plus b."
+  description: "Two sliders control the slope and y-intercept of a line."
+  keyboard: true
+  dataTable: true
+  reducedMotionFallback: true

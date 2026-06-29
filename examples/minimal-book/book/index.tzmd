@@ -1,0 +1,21 @@
+---
+title: Welcome
+description: A minimal TzIB book.
+order: 1
+---
+
+# Welcome
+
+TzIB starts as a readable book and adds executable or visual material where it helps.
+
+Inline math works with $y = mx + b$.
+
+$$
+y = mx + b
+$$ {#eq-linear}
+
+As shown in @eq-linear, equation references are normalized by the compiler.
+
+<Callout type="idea" title="Book first">
+The reading surface should remain calm even when the chapter contains executable ideas.
+</Callout>

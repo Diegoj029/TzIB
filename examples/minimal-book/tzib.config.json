@@ -1,0 +1,20 @@
+{
+  "book": {
+    "title": "Minimal TzIB Book",
+    "language": "en",
+    "license": "CC-BY-4.0"
+  },
+  "content": {
+    "root": "./book",
+    "assets": ["./public"]
+  },
+  "theme": {
+    "tokens": "./theme/tzib.theme.yml"
+  },
+  "labs": {
+    "enabled": true,
+    "defaultMode": "inline",
+    "persistLocalProgress": true,
+    "allowReset": true
+  }
+}

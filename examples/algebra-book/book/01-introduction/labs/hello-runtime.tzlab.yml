@@ -1,0 +1,36 @@
+id: hello-runtime
+title: Hello Runtime
+description: Edit the message and run the JavaScript cell.
+mode: inline
+estimatedTime: 5m
+access:
+  visibility: public
+runtime:
+  default: javascript
+layout:
+  type: split
+  instructions: left
+  workspace: right
+files:
+  - path: hello.js
+    editable: true
+    starter: |
+      const message = "Hello from TzIB"
+      console.log(message)
+tasks:
+  - id: run-message
+    title: Run the message
+    instructions: |
+      Run the starter file and inspect the output.
+    check:
+      type: js-test
+      file: hello.js
+hints:
+  - id: hint-1
+    text: The console output appears in the lab output panel.
+solution:
+  visibility: after-checkpoint
+  files:
+    - path: hello.js
+      content: |
+        console.log("Hello from TzIB")

@@ -1,0 +1,33 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/ast" },
+    { "path": "./packages/manifest" },
+    { "path": "./packages/theme" },
+    { "path": "./packages/math" },
+    { "path": "./packages/math-graph" },
+    { "path": "./packages/lab" },
+    { "path": "./packages/runtime-core" },
+    { "path": "./packages/runtime-js" },
+    { "path": "./packages/parser" },
+    { "path": "./packages/compiler" },
+    { "path": "./packages/renderer-html" },
+    { "path": "./packages/export-html" },
+    { "path": "./packages/export-pdf" },
+    { "path": "./packages/core" },
+    { "path": "./packages/svg" },
+    { "path": "./packages/controls" },
+    { "path": "./packages/animation" },
+    { "path": "./packages/components-core" },
+    { "path": "./packages/interactive" },
+    { "path": "./packages/runtime-python" },
+    { "path": "./packages/runtime-sql" },
+    { "path": "./packages/runtime-wasm" },
+    { "path": "./packages/runtime-remote" },
+    { "path": "./packages/plugin-api" },
+    { "path": "./packages/renderer-static" },
+    { "path": "./packages/renderer-react" },
+    { "path": "./packages/export-epub" },
+    { "path": "./packages/cli" }
+  ]
+}

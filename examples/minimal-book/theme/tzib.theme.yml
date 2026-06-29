@@ -1,0 +1,9 @@
+id: technical-manual
+colors:
+  background: "#FFFDF8"
+  text: "#171717"
+  muted: "#5F6368"
+  accent: "#315C7C"
+layout:
+  contentWidth: "760px"
+  wideWidth: "1120px"

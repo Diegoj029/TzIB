@@ -1,0 +1,25 @@
+---
+title: Linear Functions
+description: Learn how slope and intercept change a line.
+order: 1
+---
+
+# Linear Functions
+
+A linear function has the form:
+
+$$
+y = mx + b
+$$ {#eq-linear}
+
+The parameter $m$ controls the **slope**. The parameter $b$ controls the **y-intercept**.
+
+<MathGraph src="./graphs/line-explorer.tzgraph.yml" />
+
+When $m > 0$, the line rises from left to right. When $m < 0$, it falls.
+
+<Callout type="idea" title="Main idea">
+The slope is a rate of change. It tells you how much $y$ changes when $x$ increases by one unit.
+</Callout>
+
+<Lab src="./labs/hello-runtime.tzlab.yml" />

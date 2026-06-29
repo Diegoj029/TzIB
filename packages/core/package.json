@@ -1,0 +1,25 @@
+{
+  "name": "@tzib/core",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@tzib/ast": "0.1.0",
+    "@tzib/compiler": "0.1.0",
+    "@tzib/lab": "0.1.0",
+    "@tzib/manifest": "0.1.0",
+    "@tzib/math-graph": "0.1.0",
+    "@tzib/parser": "0.1.0",
+    "@tzib/renderer-html": "0.1.0",
+    "@tzib/runtime-core": "0.1.0",
+    "@tzib/theme": "0.1.0"
+  }
+}

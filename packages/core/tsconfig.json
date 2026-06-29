@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/.tsbuildinfo"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../ast" },
+    { "path": "../compiler" },
+    { "path": "../lab" },
+    { "path": "../manifest" },
+    { "path": "../math-graph" },
+    { "path": "../parser" },
+    { "path": "../renderer-html" },
+    { "path": "../runtime-core" },
+    { "path": "../theme" }
+  ]
+}
